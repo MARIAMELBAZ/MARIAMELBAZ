@@ -53,4 +53,4 @@ Full-stack bilingual web platform and custom content-management dashboard built 
 
 - **LinkedIn:** [linkedin.com/in/mariamelbaz](https://www.linkedin.com/in/mariamelbaz/)
 - **Email:** [mariam.elbaz.dev@gmail.com]
-- **Portfolio:** [[PORTFOLIO_URL](https://portfolio-6gwsamzpf-mariam-elbaz1.vercel.app/)]
+- **Portfolio:** [[PORTFOLIO_URL](https://portfolio-jet-nu-25.vercel.app/)]
